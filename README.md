@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy policy 125, communications at policy institutions 15, data and tech roles at policy institutions 58).
+Last updated 2026-12-02 16:17 UTC. Open jobs: 322 (policy research 122, energy policy 127, communications at policy institutions 15, data and tech roles at policy institutions 58).
 
 ## Files
 
@@ -26,7 +26,7 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 
 ## Open jobs
 
-### Policy research (124)
+### Policy research (122)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -52,8 +52,6 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 | Charles River Associates | [Senior Associate (Antitrust & Competition Economics practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/3683045) | Boston, MA, United States; Chicago, IL, United States; Oakland, CA, United States (+1 more) | unclear | yes | 4 | 2021-11-22 |
 | cnas | [Fellow/Senior Fellow](https://cnas.bamboohr.com/careers/145) | Washington, District of Columbia, United States | unclear | yes |  | 2026-11-09 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Research Finance & Operations Coordinator - McCourt School of Public Policy - Georgetown University](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/125-E-St-NW-5th-Floor/Research-Finance---Operations-Coordinator---McCourt-School-of-Public-Policy---Georgetown-University_JR27899) | 125 E St NW 5th Floor | unclear | yes | 2 | 2026-10-21 |
-| The Brookings Institution | [Research Assistant, Economic Studies](https://careers-brookings.icims.com/jobs/3923/research-assistant%2c-economic-studies-%28job-id%3a-2026-3923%29/job) | Washington, DC, US | unclear | yes |  | 2026-10-23 |
-| The Brookings Institution | [Senior Research Assistant, The Hamilton Project](https://careers-brookings.icims.com/jobs/3892/senior-research-assistant%2c-the-hamilton-project-%28job-id%3a-2026-3892%29/job) | Washington, DC, US | unclear | yes | 1 | 2026-10-12 |
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009) | Washington, D.C.; Interns | unclear | no |  | 2026-11-12 |
 | Charles River Associates | [(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300) | Boston, MA, United States; Chicago, IL, United States; New York, NY, United States (+6 more) | unclear | no |  | 2026-08-28 |
 | FAS | [Policy Entrepreneurship, Manager/Senior Manager](https://fas.applytojob.com/apply/jobs/details/Gvh3qKMaXK) | Washington DC, DC | unclear | no | 8 | 2026-10-16 |
@@ -87,18 +85,18 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 | The Brattle Group | [Associate, MBA - Economics/Finance](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4726469005) | Washington, District of Columbia, United States; Boston, Massachusetts, United States; Chicago, Illinois, United States (+2 more) | not_mentioned | yes |  | 2026-08-21 |
 | The Brattle Group | [Associate, MBA - Economics/Finance](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4726407005) | Chicago, Illinois, United States; Boston, Massachusetts, United States; New York, New York, United States (+2 more) | not_mentioned | yes |  | 2026-08-21 |
 | The Brattle Group | [Associate, MBA - Economics/Finance](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4725704005) | Boston, Massachusetts, United States; Chicago, Illinois, United States; New York, New York, United States (+2 more) | not_mentioned | yes |  | 2026-08-21 |
-| The Brookings Institution | [Project Manager and Research Analyst](https://careers-brookings.icims.com/jobs/3920/project-manager-and-research-analyst-%28job-id%3a-2026-3920%29/job) | Washington, DC, US | not_mentioned | yes | 4 | 2026-10-13 |
 | urban/wd115/Urban-Careers | [Research Assistant (Family and Financial Well-Being)](https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant--Family-and-Financial-Well-Being-_R-801663-1) | The Urban Institute (DC) | not_mentioned | yes |  | 2026-11-30 |
 | urban/wd115/Urban-Careers | [Research Assistant – Quantitative (Health, Income, and Benefits Policy Division)](https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801655) | The Urban Institute (DC) | not_mentioned | yes | 1 | 2026-10-23 |
-| AEI | [Spring Intern: Economic Policy](https://internships-aei.icims.com/jobs/2670/spring-intern%3a-economic-policy/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Spring Intern: Education Policy](https://internships-aei.icims.com/jobs/2698/spring-intern%3a-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Summer Intern: Center for Technology, Science, and Energy – Science Policy](https://internships-aei.icims.com/jobs/2775/summer-intern%3a-center-for-technology%2c-science%2c-and-energy-%e2%80%93-science-policy/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Summer Intern: Center for Technology, Science, and Energy – Technology Policy](https://internships-aei.icims.com/jobs/2776/summer-intern%3a-center-for-technology%2c-science%2c-and-energy-%e2%80%93-technology-policy/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Summer Intern: Economic Policy](https://internships-aei.icims.com/jobs/2770/summer-intern%3a-economic-policy/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Summer Intern: Education Policy](https://internships-aei.icims.com/jobs/2772/summer-intern%3a-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
+| AEI | [Spring Intern: Economic Policy](https://internships-aei.icims.com/jobs/2670/spring-intern%3a-economic-policy/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Spring Intern: Education Policy](https://internships-aei.icims.com/jobs/2698/spring-intern%3a-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Summer Intern: Center for Technology, Science, and Energy – Science Policy](https://internships-aei.icims.com/jobs/2775/summer-intern%3a-center-for-technology%2c-science%2c-and-energy-%e2%80%93-science-policy/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Summer Intern: Center for Technology, Science, and Energy – Technology Policy](https://internships-aei.icims.com/jobs/2776/summer-intern%3a-center-for-technology%2c-science%2c-and-energy-%e2%80%93-technology-policy/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Summer Intern: Economic Policy](https://internships-aei.icims.com/jobs/2770/summer-intern%3a-economic-policy/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Summer Intern: Education Policy](https://internships-aei.icims.com/jobs/2772/summer-intern%3a-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
 | avalerehealth | [Associate Principal, Policy (Medicare Part B) Remote working location](https://jobs.lever.co/avalerehealth/3e1ba274-3939-4d6d-b24a-027f4f49ee05) | Remote (US); Washington DC | not_mentioned | no | 7 | 2026-02-24 |
 | avalerehealth | [Associate Principal, Policy (Vaccines)- Remote US Work role](https://jobs.lever.co/avalerehealth/412e86d3-8aa9-47c0-8ad9-a5b615990336) | Remote (US); Washington DC | not_mentioned | no | 6 | 2026-09-18 |
 | BRG | [Associate Director - Retail Performance Improvement](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Boston-MA/Associate-Director---Retail-Performance-Improvement_JR100088) | Boston, MA; New York, NY; Chicago, IL (+1 more) | not_mentioned | no | 9 | 2026-08-28 |
+| Center for Strategic and International Studies, Inc. | [Deputy Director and Fellow, China Power Project](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4518764009) | Washington, D.C.; Senior Staff (Fellow and above) | not_mentioned | no | 5 | 2026-12-01 |
 | Center for Strategic and International Studies, Inc. | [Intern--Global Health Policy Center (Fall 2026)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4406652009) | Washington, D.C.; Interns | not_mentioned | no |  | 2026-09-17 |
 | Charles River Associates | [Analyst Intern (Labor & Employment practice) - Winter/Spring 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8243522) | College Station, TX, United States; Tallahassee, FL, United States | not_mentioned | no |  | 2026-09-30 |
 | Charles River Associates | [Senior Associate/Digital Forensics (Forensic Services practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/3390182) | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States (+4 more) | not_mentioned | no | 5 | 2021-08-13 |
@@ -155,7 +153,7 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 | RAND Corporation | [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) | citizen_or_clearance | no | 15 | 2026-11-12 |
 | RAND Corporation | [RAND Summer Associate Program - POLICY Research](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/RAND-Summer-Associate-Program---POLICY-Research_R3660) | Santa Monica, CA (Greater Los Angeles Area); Pittsburgh, PA; Boston, MA (+2 more) | citizen_or_clearance | no |  | 2026-10-16 |
 
-### Energy policy (125)
+### Energy policy (127)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -170,7 +168,7 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 | ProSidian Consulting, LLC | [Mid Level Energy Programs Economist](https://jobs.smartrecruiters.com/prosidianconsulting/743999664070643) | Washington, DC, United States | unclear | no |  | 2017-12-22 |
 | ProSidian Consulting, LLC | [Senior Level Energy Programs Economist](https://jobs.smartrecruiters.com/prosidianconsulting/743999664070610) | Washington, DC, United States | unclear | no |  | 2017-12-22 |
 | ProSidian Consulting, LLC | [Senior Level Energy Programs Regulatory Advisor](https://jobs.smartrecruiters.com/prosidianconsulting/743999664070676) | Washington, DC, United States | unclear | no |  | 2017-12-22 |
-| AEI | [Center for Technology, Science, and Energy – Energy and Climate Policy](https://internships-aei.icims.com/jobs/2779/center-for-technology%2c-science%2c-and-energy-%e2%80%93-energy-and-climate-policy/job) | US-DC | not_mentioned | yes |  | 2024-12-01 |
+| AEI | [Center for Technology, Science, and Energy – Energy and Climate Policy](https://internships-aei.icims.com/jobs/2779/center-for-technology%2c-science%2c-and-energy-%e2%80%93-energy-and-climate-policy/job) | US-DC | not_mentioned | yes |  | 2024-12-02 |
 | City of Austin | [Assistant City Attorney I, II, or III - Utilities and Regulatory](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Austin-City-Hall/Assistant-City-Attorney-I--II--or-III---Utilities-and-Regulatory_JR105646) | Austin City Hall | not_mentioned | yes |  | 2026-10-28 |
 | City of Austin | [Assistant City Attorney IV or V - Utilities and Regulatory - Austin City Attorney's Office](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Austin-City-Hall/Assistant-City-Attorney-IV-or-V---Utilities-and-Regulatory---Austin-City-Attorney-s-Office_JR105924) | Austin City Hall | not_mentioned | yes |  | 2026-11-18 |
 | City of Austin | [Utility Account Analyst - Austin Water](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Waller-Creek-Center/Utility-Account-Analyst---Austin-Water_JR105952) | Waller Creek Center | not_mentioned | yes | 4 | 2026-11-20 |
@@ -230,12 +228,14 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 | WSP | [Senior Energy Regulatory Advisor](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97265) | United States | not_mentioned | no |  | 2026-10-16 |
 | Air Products | [European Energy Analyst](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Brussels-Belgium/European-Energy-Analyst_JR-2026-21847-1) |  | not checked | no |  | 2026-10-25 |
 | Cushman & Wakefield | [Energy Analyst](https://cw.wd1.myworkdayjobs.com/external/job/Chicago-Illinois-USA/Energy-Analyst_R336520) |  | not checked | no |  | 2026-10-01 |
+| wri/wd501/WRI | [Manager, State Clean Energy Policy](https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Manager--Clean-Energy-Community-Programs_2026-JR100594) | Washington, D.C., United States | not checked | no |  | 2026-12-01 |
 | Dewberry | [Subsurface Utility Engineering (SUE) Utility Analyst](https://careers-dewberry.icims.com/jobs/16563/subsurface-utility-engineering-%28sue%29-utility-analyst/job) | Raleigh, NC, US | no_sponsorship | yes |  | 2026-10-30 |
 | Dewberry | [Subsurface Utility Engineering (SUE) Utility Analyst](https://careers-dewberry.icims.com/jobs/16465/subsurface-utility-engineering-%28sue%29-utility-analyst/job) | Gainesville, VA, US | no_sponsorship | yes |  | 2026-10-13 |
 | Dewberry | [Subsurface Utility Engineering (SUE) Utility Analyst](https://careers-dewberry.icims.com/jobs/16300/subsurface-utility-engineering-%28sue%29-utility-analyst/job) | Charlotte, NC, US | no_sponsorship | yes |  | 2026-09-02 |
 | Dewberry | [Subsurface Utility Engineering (SUE) Utility Analyst](https://careers-dewberry.icims.com/jobs/15883/subsurface-utility-engineering-%28sue%29-utility-analyst/job) | Gainesville, VA, US | no_sponsorship | yes |  | 2026-06-15 |
 | ICF International | [Energy Analyst (Interconnection & Transmission) - US Remote](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Energy-Consultant-for-Interconnection_R2602930) | Reston, VA; Philadelphia, PA; New York, NY (+1 more) | no_sponsorship | yes | 2 | 2026-11-20 |
 | Idaho Power | [GIS Utility Model Analyst or Senior](https://idahopowercompany.wd1.myworkdayjobs.com/external/job/Boise-ID/GIS-Utility-Model-Analyst-or-Senior_R0005018) | Boise, ID | no_sponsorship | yes | 1 | 2026-11-05 |
+| Voltus | [Energy Markets Analyst](https://jobs.lever.co/voltus/2e47d374-cce3-460f-b107-bb42e0e82f4e) | Remote | no_sponsorship | yes |  | 2026-11-30 |
 | Voltus | [Senior Energy Markets Analyst, PJM](https://jobs.lever.co/voltus/9714394d-00dc-43a0-b9c1-c79f95375c4f) | Remote | no_sponsorship | yes | 3 | 2026-11-17 |
 | Bloom Energy | [Utilities Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Utilities-Analyst-Intern_JR-25348) | San Jose, California | no_sponsorship | no |  | 2026-11-11 |
 | GE Vernova | [GE Vernova - Energy Technology Analyst Intern - Summer 2027](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/GE-Vernova---Energy-Technology-Analyst-Intern---Summer-2027_R5054316-2) | Schenectady | no_sponsorship | no |  | 2026-10-09 |
@@ -251,7 +251,7 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 | The Cadmus Group, Inc. | [Clean Energy Analyst - Engineer](https://careers-cadmusgroup.icims.com/jobs/3262/clean-energy-analyst---engineer/job) | Boulder, CO, US; Boston, MA, US; Arlington, VA, US (+3 more) | citizen_or_clearance | yes | 2 | 2026-11-03 |
 | The Cadmus Group, Inc. | [Energy Research & Project Analyst](https://careers-cadmusgroup.icims.com/jobs/3264/energy-research-%26-project-analyst/job) | Boulder, CO, US; Portland, OR, US | citizen_or_clearance | yes | 2 | 2026-11-10 |
 | AeroVironment | [Directed Energy Senior Process Analyst](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Directed-Energy-Senior-Process-Analyst_9373-1) | Albuquerque, NM | citizen_or_clearance | no | 5 | 2026-11-13 |
-| Anduril Industries | [Senior Vehicle Energy Regulation Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5279448007?gh_jid=5279448007) | Santa Ana, California, United States; Costa Mesa, California, United States | citizen_or_clearance | no | 5 | 2026-10-30 |
+| Anduril Industries | [Senior Vehicle Energy Regulation Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5279448007?gh_jid=5279448007) | Santa Ana, California, United States | citizen_or_clearance | no | 5 | 2026-10-30 |
 | Booz Allen | [Energy Analyst](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Riverdale-MD/Energy-Analyst_R0248593) | Riverdale, MD | citizen_or_clearance | no | 7 | 2026-09-02 |
 | Booz Allen | [Energy Analyst](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Riverdale-MD/Energy-Analyst_R0248591) | Riverdale, MD | citizen_or_clearance | no | 7 | 2026-09-02 |
 | Booz Allen | [Oil and Gas Energy Analyst](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Riverdale-MD/Oil-and-Gas-Energy-Analyst_R0248598) | Riverdale, MD | citizen_or_clearance | no | 7 | 2026-09-02 |
@@ -293,12 +293,12 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 | cnas | [Editor/Senior Editor](https://cnas.bamboohr.com/careers/147) | Washington, District of Columbia, United States; Remote | unclear | no | 6 | 2026-11-09 |
 | avalerehealth | [Senior Editorial Project Specialist](https://jobs.lever.co/avalerehealth/98de9daf-8b13-4443-8053-6eaa4f27aea1) | Philadelphia, PA; Washington DC | not_mentioned | yes | 2 | 2026-10-28 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Communications and Events Associate](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Law-Center/Communications-and-Events-Associate_JR27735) | Law Center | not_mentioned | yes | 3 | 2026-11-13 |
-| AEI | [Spring Intern: Communications and Marketing Systems](https://internships-aei.icims.com/jobs/2668/spring-intern%3a-communications-and-marketing-systems/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Spring Intern: Critical Threats Project - Communications and Operations](https://internships-aei.icims.com/jobs/2677/spring-intern%3a-critical-threats-project---communications-and-operations/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Spring Intern: Media Relations](https://internships-aei.icims.com/jobs/2663/spring-intern%3a-media-relations/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Spring Intern: US Foreign Policy and Communications](https://internships-aei.icims.com/jobs/2681/spring-intern%3a-us-foreign-policy-and-communications/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Summer Intern: Communications and Marketing Systems](https://internships-aei.icims.com/jobs/2788/summer-intern%3a-communications-and-marketing-systems/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Summer Intern: Media Relations](https://internships-aei.icims.com/jobs/2784/summer-intern%3a-media-relations/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
+| AEI | [Spring Intern: Communications and Marketing Systems](https://internships-aei.icims.com/jobs/2668/spring-intern%3a-communications-and-marketing-systems/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Spring Intern: Critical Threats Project - Communications and Operations](https://internships-aei.icims.com/jobs/2677/spring-intern%3a-critical-threats-project---communications-and-operations/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Spring Intern: Media Relations](https://internships-aei.icims.com/jobs/2663/spring-intern%3a-media-relations/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Spring Intern: US Foreign Policy and Communications](https://internships-aei.icims.com/jobs/2681/spring-intern%3a-us-foreign-policy-and-communications/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Summer Intern: Communications and Marketing Systems](https://internships-aei.icims.com/jobs/2788/summer-intern%3a-communications-and-marketing-systems/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Summer Intern: Media Relations](https://internships-aei.icims.com/jobs/2784/summer-intern%3a-media-relations/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
 | Center for Strategic and International Studies, Inc. | [Intern, Communications (Spring 2027)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4467776009) | Washington, D.C.; Interns | not_mentioned | no |  | 2026-10-27 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Director of Digital Strategy, Center for Children and Families - McCourt School of Public Policy - Georgetown University](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/500-First-St-NW-1st-Floor/Director-of-Digital-Strategy--Center-for-Children-and-Families---McCourt-School-of-Public-Policy---Georgetown-University_JR28050-1) | 500 First St NW 1st Floor | not_mentioned | no | 8 | 2026-11-23 |
 | Partnership for Public Service | [Policy Communications Manager](https://job-boards.greenhouse.io/partnershipforpublicservice/jobs/4473877009) | Washington, DC | not_mentioned | no | 5 | 2026-10-30 |
@@ -327,8 +327,8 @@ Last updated 2026-12-01 16:11 UTC. Open jobs: 322 (policy research 124, energy p
 | mathematica/4 | [Sr. Business Intelligence Analyst](https://mathematica.csod.com/ux/ats/careersite/4/job/396?c=mathematica) | US; Princeton, NJ, US; Washington, DC, US | not_mentioned | yes |  | 11/9/2026 |
 | mathematica/4 | [Sr. Data Analytics Developer](https://mathematica.csod.com/ux/ats/careersite/4/job/375?c=mathematica) | Chicago, IL, US; Princeton, NJ, US; Washington, DC, US (+1 more) | not_mentioned | yes |  | 9/16/2026 |
 | mathematica/4 | [Statistician, Healthcare Evaluation & Disability (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/387?c=mathematica) | Ann Arbor, MI, US; Cambridge, MA, US; Chicago, IL, US (+3 more) | not_mentioned | yes |  | 10/19/2026 |
-| AEI | [Spring Intern: Data Analysis and Education Policy](https://internships-aei.icims.com/jobs/2699/spring-intern%3a-data-analysis-and-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
-| AEI | [Summer Intern: Data Analysis and Education Policy](https://internships-aei.icims.com/jobs/2778/summer-intern%3a-data-analysis-and-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-01 |
+| AEI | [Spring Intern: Data Analysis and Education Policy](https://internships-aei.icims.com/jobs/2699/spring-intern%3a-data-analysis-and-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
+| AEI | [Summer Intern: Data Analysis and Education Policy](https://internships-aei.icims.com/jobs/2778/summer-intern%3a-data-analysis-and-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-02 |
 | avalerehealth | [Associate Director, Media Data Science](https://jobs.lever.co/avalerehealth/1d1f3668-f195-4074-902a-7623cbf81ea3) | Remote (US) | not_mentioned | no | 6 | 2026-02-26 |
 | Code for America | [Lead Product Manager](https://job-boards.greenhouse.io/codeforamerica/jobs/7407338) | Remote (in the U.S.); Varies | not_mentioned | no | 7 | 2025-11-18 |
 | Code for America | [Principal Product Manager](https://job-boards.greenhouse.io/codeforamerica/jobs/8404368) | Remote (in the U.S.); Varies | not_mentioned | no | 10 | 2026-11-23 |
