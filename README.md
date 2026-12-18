@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-17 16:12 UTC. Open jobs: 325 (policy research 125, energy policy 118, communications at policy institutions 21, data and tech roles at policy institutions 61).
+Last updated 2026-12-18 13:15 UTC. Open jobs: 328 (policy research 125, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 61).
 
 ## Files
 
@@ -156,7 +156,7 @@ Last updated 2026-12-17 16:12 UTC. Open jobs: 325 (policy research 125, energy p
 | RAND Corporation | [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) | citizen_or_clearance | no | 15 | 2026-11-12 |
 | RAND Corporation | [RAND Summer Associate Program - POLICY Research](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/RAND-Summer-Associate-Program---POLICY-Research_R3660) | Santa Monica, CA (Greater Los Angeles Area); Pittsburgh, PA; Boston, MA (+2 more) | citizen_or_clearance | no |  | 2026-10-16 |
 
-### Energy policy (118)
+### Energy policy (120)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -216,6 +216,8 @@ Last updated 2026-12-17 16:12 UTC. Open jobs: 325 (policy research 125, energy p
 | SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000157835416) | Boston, MA, United States | not_mentioned | no |  | 2026-10-26 |
 | SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000157836760) | New York, NY, United States | not_mentioned | no |  | 2026-10-26 |
 | The Brattle Group | [Energy Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) | Boston, Massachusetts, United States | not_mentioned | no |  | 2026-09-18 |
+| Veolia | [Energy Market Analyst](https://jobs.smartrecruiters.com/Veolia/744000167166354) | Boston, MA, United States | not_mentioned | no |  | 2026-12-15 |
+| Veolia | [Utility Rates & Regulatory Business (Multiple Levels)](https://jobs.smartrecruiters.com/Veolia/744000167170104) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-15 |
 | Veolia Environnement SA | [Energy Market Analyst](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000148315049) | Boston, MA, United States | not_mentioned | no |  | 2026-09-08 |
 | Veolia Environnement SA | [Utility Rates & Regulatory Business (Multiple Levels)](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164876969) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-02 |
 | Wood Mackenzie | [Senior Research Analyst - Power Market](https://woodmac.wd3.myworkdayjobs.com/woodmaccareers/job/Gurugram-IN/Senior-Research-Analyst---Power-Market_JR2909) | Gurugram, IN | not_mentioned | no | 5 | 2026-10-12 |
@@ -279,7 +281,7 @@ Last updated 2026-12-17 16:12 UTC. Open jobs: 325 (policy research 125, energy p
 | SOSi | [Energy Analyst](https://jobs.smartrecruiters.com/SOSi1/3743990017423436) | Fort Meade, MD, United States | citizen_or_clearance | no |  | 2026-12-14 |
 | The Aerospace Corporation | [Space Domain Awareness and Directed Energy Analyst](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/Space-Domain-Awareness-and-Directed-Energy-Analyst_R017078) | Colorado Springs, CO | citizen_or_clearance | no | 5 | 2026-11-04 |
 
-### Communications at policy institutions (21)
+### Communications at policy institutions (22)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -290,6 +292,7 @@ Last updated 2026-12-17 16:12 UTC. Open jobs: 325 (policy research 125, energy p
 | American Institutes for Research | [Psychology Item Writer (Independent Consultant)](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5508351008) | US-Remote; Remote (United States) | not_mentioned | yes |  | 2026-12-10 |
 | American Institutes for Research | [Sociology Item Writer (Independent Consultant)](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5508362008) | US-Remote; Remote (United States) | not_mentioned | yes |  | 2026-12-10 |
 | American Institutes for Research | [Verbal Reasoning Item Writer (Independent Consultant)](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5508355008) | US-Remote; Remote (United States) | not_mentioned | yes |  | 2026-12-10 |
+| avalerehealth | [Editor](https://jobs.lever.co/avalerehealth/5ebe8c33-d03b-48bf-8538-4f43930661df) | Remote (US) | not_mentioned | yes | 2 | 2026-09-16 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Communications and Events Associate](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Law-Center/Communications-and-Events-Associate_JR27735) | Law Center | not_mentioned | yes | 3 | 2026-11-13 |
 | AEI | [Spring Intern: Communications and Marketing Systems](https://internships-aei.icims.com/jobs/2668/spring-intern%3a-communications-and-marketing-systems/job) | US-DC | not_mentioned | no |  | 2024-12-17 |
 | AEI | [Spring Intern: Media Relations](https://internships-aei.icims.com/jobs/2663/spring-intern%3a-media-relations/job) | US-DC | not_mentioned | no |  | 2024-12-17 |
