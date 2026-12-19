@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-18 13:15 UTC. Open jobs: 328 (policy research 125, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 61).
+Last updated 2026-12-19 15:19 UTC. Open jobs: 329 (policy research 126, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 61).
 
 ## Files
 
@@ -26,7 +26,7 @@ Last updated 2026-12-18 13:15 UTC. Open jobs: 328 (policy research 125, energy p
 
 ## Open jobs
 
-### Policy research (125)
+### Policy research (126)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -53,6 +53,7 @@ Last updated 2026-12-18 13:15 UTC. Open jobs: 328 (policy research 125, energy p
 | Charles River Associates | [Senior Associate (Antitrust & Competition Economics practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/3683045) | Boston, MA, United States; Chicago, IL, United States; Oakland, CA, United States (+1 more) | unclear | yes | 3 | 2021-11-22 |
 | cnas | [Fellow](https://cnas.bamboohr.com/careers/150) | Washington, District of Columbia, United States | unclear | yes |  | 2026-12-08 |
 | cnas | [Fellow/Senior Fellow](https://cnas.bamboohr.com/careers/145) | Washington, District of Columbia, United States | unclear | yes |  | 2026-11-09 |
+| FAS | [Senior Associate, AI Policy](https://fas.applytojob.com/apply/jobs/details/0aUCd4k4no) | Washington DC, DC | unclear | yes | 2 | 2026-12-18 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Research Finance & Operations Coordinator - McCourt School of Public Policy - Georgetown University](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/125-E-St-NW-5th-Floor/Research-Finance---Operations-Coordinator---McCourt-School-of-Public-Policy---Georgetown-University_JR27899) | 125 E St NW 5th Floor | unclear | yes | 2 | 2026-10-21 |
 | Center for Strategic and International Studies, Inc. | [Spring Intern, Geopolitics and Foreign Policy Department and Middle East Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4503266009) | Washington, D.C.; Interns | unclear | no |  | 2026-11-12 |
 | Charles River Associates | [(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300) | Boston, MA, United States; Chicago, IL, United States; New York, NY, United States (+6 more) | unclear | no |  | 2026-08-28 |
