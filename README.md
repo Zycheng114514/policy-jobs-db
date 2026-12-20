@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-19 15:19 UTC. Open jobs: 329 (policy research 126, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 61).
+Last updated 2026-12-20 13:06 UTC. Open jobs: 329 (policy research 127, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 60).
 
 ## Files
 
@@ -26,7 +26,7 @@ Last updated 2026-12-19 15:19 UTC. Open jobs: 329 (policy research 126, energy p
 
 ## Open jobs
 
-### Policy research (126)
+### Policy research (127)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -105,6 +105,7 @@ Last updated 2026-12-19 15:19 UTC. Open jobs: 329 (policy research 126, energy p
 | georgetown/wd1/Georgetown_Admin_Careers | [Executive Director, Institute for Technology Law and Policy](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Law-Center/Executive-Director--Institute-for-Technology-Law-and-Policy_JR28140) | Law Center | not_mentioned | no | 8 | 2026-11-13 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Human Resources Policy & Procedures Specialist](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/2115-Wisconsin-Avenue/Human-Resources-Policy---Procedures-Specialist_JR27579-1) | 2115 Wisconsin Avenue | not_mentioned | no | 5 | 2026-09-24 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Policy Director, Economic Dignity Lab - McCourt School of Public Policy - Georgetown University](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/125-E-St-NW-1st-Floor/Policy-Director--Economic-Dignity-Lab---McCourt-School-of-Public-Policy---Georgetown-University_JR27896) | 125 E St NW 1st Floor | not_mentioned | no | 5 | 2026-10-21 |
+| Public Knowledge | [Summer 2027 Sherwin Lee Siy Tech Policy Internship](https://publicknowledge.applytojob.com/apply/jobs/details/vp29jb6Vay) | Washington, DC | not_mentioned | no |  | 2026-12-19 |
 | The Brattle Group | [Associate, PhD - Economics Focus (2027)](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744190005) | San Francisco, California, United States; Boston, Massachusetts, United States; Chicago, Illinois, United States (+2 more) | not_mentioned | no |  | 2026-10-15 |
 | The Brattle Group | [Associate, PhD - Economics Focus (2027)](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744189005) | Washington, District of Columbia, United States; Boston, Massachusetts, United States; Chicago, Illinois, United States (+2 more) | not_mentioned | no |  | 2026-10-15 |
 | The Brattle Group | [Associate, PhD - Economics Focus (2027)](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744188005) | New York, New York, United States; Boston, Massachusetts, United States; Chicago, Illinois, United States (+2 more) | not_mentioned | no |  | 2026-10-15 |
@@ -309,7 +310,7 @@ Last updated 2026-12-19 15:19 UTC. Open jobs: 329 (policy research 126, energy p
 | wri/wd501/WRI | [Speechwriter and Executive Communications Manager](https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Speechwriter-and-Executive-Communications-Manager_2026-JR100629) | Washington, D.C., United States | no_sponsorship | yes | 3 | 2026-12-10 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Communications Specialist (multiple opportunities)](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Washington-DC/Communication-Officer--multiple-opportunities-_JR27750) | Washington DC | citizen_or_clearance | yes | 1 | 2026-11-17 |
 
-### Data and tech roles at policy institutions (61)
+### Data and tech roles at policy institutions (60)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -325,7 +326,6 @@ Last updated 2026-12-19 15:19 UTC. Open jobs: 329 (policy research 126, energy p
 | mathematica/4 | [Data Scientist](https://mathematica.csod.com/ux/ats/careersite/4/job/390?c=mathematica) | Princeton, NJ, US; Washington, DC, US; US | not_mentioned | yes |  | 12/16/2026 |
 | mathematica/4 | [Digital Quality Measure Developer (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/381?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 10/12/2026 |
 | mathematica/4 | [Full Stack Software Engineer (Front-End Focus)](https://mathematica.csod.com/ux/ats/careersite/4/job/423?c=mathematica) | US | not_mentioned | yes | 2 | 12/15/2026 |
-| mathematica/4 | [Human Services Research Analyst (Quantitative Research)](https://mathematica.csod.com/ux/ats/careersite/4/job/404?c=mathematica) | Cambridge, MA, US; Princeton, NJ, US; Washington, DC, US (+2 more) | not_mentioned | yes |  | 11/20/2026 |
 | mathematica/4 | [Human Services Researcher, Data Strategy and Analytics (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/406?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Washington, DC, US (+2 more) | not_mentioned | yes |  | 11/20/2026 |
 | mathematica/4 | [Quantitative Researcher, Human Services (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/394?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 11/5/2026 |
 | mathematica/4 | [Senior Cloud Infrastructure Engineer](https://mathematica.csod.com/ux/ats/careersite/4/job/424?c=mathematica) | Princeton, NJ, US; Washington, DC, US; US | not_mentioned | yes |  | 12/14/2026 |
