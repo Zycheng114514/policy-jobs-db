@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-21 15:19 UTC. Open jobs: 329 (policy research 127, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 60).
+Last updated 2026-12-22 12:48 UTC. Open jobs: 329 (policy research 128, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 59).
 
 ## Files
 
@@ -26,7 +26,7 @@ Last updated 2026-12-21 15:19 UTC. Open jobs: 329 (policy research 127, energy p
 
 ## Open jobs
 
-### Policy research (127)
+### Policy research (128)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -74,6 +74,7 @@ Last updated 2026-12-21 15:19 UTC. Open jobs: 329 (policy research 127, energy p
 | mathematica/4 | [Global Research Analyst](https://mathematica.csod.com/ux/ats/careersite/4/job/421?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 12/14/2026 |
 | mathematica/4 | [Medicaid Researcher - Policy & Program](https://mathematica.csod.com/ux/ats/careersite/4/job/415?c=mathematica) | Princeton, NJ, US; Washington, DC, US; US | not_mentioned | yes |  | 12/3/2026 |
 | mathematica/4 | [Project Manager, Human Services Policy (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/395?c=mathematica) | Ann Arbor, MI, US; Cambridge, MA, US; Chicago, IL, US (+3 more) | not_mentioned | yes |  | 12/15/2026 |
+| mathematica/4 | [Research Associate, Education & Employment](https://mathematica.csod.com/ux/ats/careersite/4/job/428?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 12/21/2026 |
 | mathematica/4 | [Senior Fellow - Medicaid (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/373?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 9/21/2026 |
 | mathematica/4 | [Senior/Principal Researcher, Medicaid Policy and Program (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/332?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 5/20/2026 |
 | Pew Research Center | [Research Associate, U.S. Demography, Race & Ethnicity](https://pewtrusts.wd5.myworkdayjobs.com/CenterExternal/job/Washington-DC-Pew-Research-Center/Research-Associate--US-Demography--Race---Ethnicity_R003304) | Washington, DC (Pew Research Center) | not_mentioned | yes | 3 | 2026-10-07 |
@@ -185,6 +186,7 @@ Last updated 2026-12-21 15:19 UTC. Open jobs: 329 (policy research 127, energy p
 | ENFRA LLC | [Energy Analyst III](https://careers-enfra.icims.com/jobs/11761/energy-analyst-iii/job) | Salt Lake City, UT, US | not_mentioned | yes |  | 2026-11-11 |
 | ENFRA LLC | [Energy Systems Analyst I](https://careers-enfra.icims.com/jobs/10890/energy-systems-analyst-i/job) | Charlotte, NC, US | not_mentioned | yes | 1 | 2026-08-24 |
 | Ferrovial | [Energy Development Analyst](https://ferrovial.wd3.myworkdayjobs.com/ferrovial_career_site/job/Austin-TX/Energy-Development-Analyst_JR18994) | Austin, TX | not_mentioned | yes | 3 | 2026-08-28 |
+| FluidStack | [Energy Policy Lead, Multistate](https://jobs.ashbyhq.com/fluidstack/aaeb3684-1a78-4afe-a6b0-12627429b51d) | Austin, TX; New York, NY | not_mentioned | yes |  | 2026-12-21 |
 | Integrated Resources INC | [Energy Analyst](https://jobs.smartrecruiters.com/IntegratedResourcesINC/92068547) | Tampa, FL, United States | not_mentioned | yes |  | 2016-05-09 |
 | Kpler | [Power Market Analyst](https://jobs.lever.co/kpler/5a0bc87b-fe06-4a53-9e7d-99aa0fb0b857) | Colorado | not_mentioned | yes | 3 | 2026-11-24 |
 | Mesa Energy Systems, Inc. | [Energy Analyst - Commercial HVAC](https://careers-emcorgroup.icims.com/jobs/54036/energy-analyst---commercial-hvac/job) | Onsite | not_mentioned | yes | 1 | 2026-10-28 |
@@ -249,7 +251,6 @@ Last updated 2026-12-21 15:19 UTC. Open jobs: 329 (policy research 127, energy p
 | The Cadmus Group, Inc. | [Clean Energy Analyst - Engineer](https://careers-cadmusgroup.icims.com/jobs/3262/clean-energy-analyst---engineer/job) | Boulder, CO, US; Boston, MA, US; Arlington, VA, US (+3 more) | citizen_or_clearance | yes | 2 | 2026-11-03 |
 | The Cadmus Group, Inc. | [Energy Research & Project Analyst](https://careers-cadmusgroup.icims.com/jobs/3264/energy-research-%26-project-analyst/job) | Boulder, CO, US; Portland, OR, US | citizen_or_clearance | yes | 2 | 2026-11-10 |
 | AeroVironment | [Directed Energy Senior Process Analyst](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Directed-Energy-Senior-Process-Analyst_9373-1) | Albuquerque, NM | citizen_or_clearance | no | 5 | 2026-11-13 |
-| Anduril Industries | [Senior Vehicle Energy Regulation Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5279448007?gh_jid=5279448007) | Santa Ana, California, United States | citizen_or_clearance | no | 5 | 2026-10-30 |
 | Booz Allen | [Energy Analyst](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Riverdale-MD/Energy-Analyst_R0248593) | Riverdale, MD | citizen_or_clearance | no | 7 | 2026-09-02 |
 | Booz Allen | [Energy Analyst](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Riverdale-MD/Energy-Analyst_R0248591) | Riverdale, MD | citizen_or_clearance | no | 7 | 2026-09-02 |
 | Booz Allen | [Oil and Gas Energy Analyst](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Riverdale-MD/Oil-and-Gas-Energy-Analyst_R0248598) | Riverdale, MD | citizen_or_clearance | no | 7 | 2026-09-02 |
@@ -310,7 +311,7 @@ Last updated 2026-12-21 15:19 UTC. Open jobs: 329 (policy research 127, energy p
 | wri/wd501/WRI | [Speechwriter and Executive Communications Manager](https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Speechwriter-and-Executive-Communications-Manager_2026-JR100629) | Washington, D.C., United States | no_sponsorship | yes | 3 | 2026-12-10 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Communications Specialist (multiple opportunities)](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Washington-DC/Communication-Officer--multiple-opportunities-_JR27750) | Washington DC | citizen_or_clearance | yes | 1 | 2026-11-17 |
 
-### Data and tech roles at policy institutions (60)
+### Data and tech roles at policy institutions (59)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -329,7 +330,7 @@ Last updated 2026-12-21 15:19 UTC. Open jobs: 329 (policy research 127, energy p
 | mathematica/4 | [Human Services Researcher, Data Strategy and Analytics (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/406?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Washington, DC, US (+2 more) | not_mentioned | yes |  | 11/20/2026 |
 | mathematica/4 | [Quantitative Researcher, Human Services (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/394?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 11/5/2026 |
 | mathematica/4 | [Senior Cloud Infrastructure Engineer](https://mathematica.csod.com/ux/ats/careersite/4/job/424?c=mathematica) | Princeton, NJ, US; Washington, DC, US; US | not_mentioned | yes |  | 12/14/2026 |
-| mathematica/4 | [Sr. Business Intelligence Analyst](https://mathematica.csod.com/ux/ats/careersite/4/job/396?c=mathematica) | US; Princeton, NJ, US; Washington, DC, US | not_mentioned | yes |  | 11/9/2026 |
+| mathematica/4 | [Sr. Business Intelligence Analyst](https://mathematica.csod.com/ux/ats/careersite/4/job/396?c=mathematica) | US; Princeton, NJ, US; Washington, DC, US | not_mentioned | yes |  | 12/21/2026 |
 | mathematica/4 | [Sr. Data Analytics Developer](https://mathematica.csod.com/ux/ats/careersite/4/job/375?c=mathematica) | Chicago, IL, US; Princeton, NJ, US; Washington, DC, US (+1 more) | not_mentioned | yes |  | 9/16/2026 |
 | AEI | [Spring Intern: Data Analysis and Education Policy](https://internships-aei.icims.com/jobs/2699/spring-intern%3a-data-analysis-and-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-17 |
 | AEI | [Summer Intern: Data Analysis and Education Policy](https://internships-aei.icims.com/jobs/2778/summer-intern%3a-data-analysis-and-education-policy/job) | US-DC | not_mentioned | no |  | 2024-12-17 |
@@ -337,7 +338,6 @@ Last updated 2026-12-21 15:19 UTC. Open jobs: 329 (policy research 127, energy p
 | Code for America | [Lead Product Manager](https://job-boards.greenhouse.io/codeforamerica/jobs/7407338) | Remote (in the U.S.); Varies | not_mentioned | no | 7 | 2025-11-18 |
 | Code for America | [Principal Product Manager](https://job-boards.greenhouse.io/codeforamerica/jobs/8404368) | Remote (in the U.S.); Varies | not_mentioned | no | 10 | 2026-11-23 |
 | Code for America | [Principal Software Engineer](https://job-boards.greenhouse.io/codeforamerica/jobs/8174930) | Remote (in the U.S.); Varies | not_mentioned | no | 10 | 2026-09-11 |
-| Code for America | [Staff Data Engineer](https://job-boards.greenhouse.io/codeforamerica/jobs/8188375) | Remote (in the U.S.); Varies | not_mentioned | no | 7 | 2026-09-11 |
 | Code for America | [Staff Software Engineer](https://job-boards.greenhouse.io/codeforamerica/jobs/8165204) | Remote (in the U.S.); Varies | not_mentioned | no | 7 | 2026-08-31 |
 | rand/wd5/External_Career_Site | [Senior Researcher, AI Strategy and Adoption (Part-Time, Term)](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/USA---Remote/Senior-Researcher--AI-Strategy-and-Adoption--Part-Time--Term-_R3688) | USA - Remote | not_mentioned | no | 13 | 2026-11-10 |
 | American Institutes for Research | [Quantitative Researcher, Healthcare Systems, Value, & Policy](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5513221008) | US-Remote; US-VA-Arlington; US-NC-Chapel Hill (+4 more) | no_sponsorship | yes | 4 | 2026-12-16 |
