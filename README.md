@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-22 12:48 UTC. Open jobs: 329 (policy research 128, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 59).
+Last updated 2026-12-23 15:20 UTC. Open jobs: 331 (policy research 128, energy policy 121, communications at policy institutions 22, data and tech roles at policy institutions 60).
 
 ## Files
 
@@ -32,7 +32,6 @@ Last updated 2026-12-22 12:48 UTC. Open jobs: 329 (policy research 128, energy p
 |---|---|---|---|---|---|---|
 | Analysis Group, Inc. | [Analyst - Accounting (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3020/analyst---accounting-%282027-start-date%29/job) | Boston, MA, US; Chicago, IL, US; Denver, CO, US (+1 more) | sponsors | yes | 3 | 2026-11-13 |
 | Center for Global Development | [Research Assistant – Lead Poisoning Research](https://centerforglobaldevelopment.applytojob.com/apply/jobs/details/dulJojZUPQ) | Washington, DC | sponsors | yes |  | 2026-12-11 |
-| Charles River Associates | [(2027 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate](https://job-boards.greenhouse.io/charlesriverassociates/jobs/7894191) | Oakland, CA, United States; Tallahassee, FL, United States; Washington, DC, United States (+6 more) | sponsors | yes |  | 2026-05-22 |
 | Charles River Associates | [Associate (Financial Economics practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/585839) | Washington, DC, United States | sponsors | yes | 3 | 2026-10-07 |
 | Charles River Associates | [Associate Principal/Commercial Strategy (Life Sciences practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8039134) | Boston, MA, United States; Chicago, IL, United States; New York, NY, United States (+2 more) | sponsors | yes | 3 | 2026-06-30 |
 | Charles River Associates | [Associate Principal/eDiscovery (Forensic Services)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/488421) | Boston, MA, United States; Chicago, IL, United States; New York, NY, United States (+1 more) | sponsors | yes |  | 2025-03-21 |
@@ -44,6 +43,7 @@ Last updated 2026-12-22 12:48 UTC. Open jobs: 329 (policy research 128, energy p
 | Charles River Associates | [Senior Associate/Recovery Services (Forensic Services practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8130463) | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States (+4 more) | sponsors | yes |  | 2026-08-14 |
 | Center for Global Development | [Policy Fellow - Market Shaping Accelerator](https://centerforglobaldevelopment.applytojob.com/apply/jobs/details/P4s4wWPxHN) | Washington, DC | sponsors | no | 12 | 2026-10-20 |
 | Charles River Associates | [Associate Principal (Intellectual Property practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/5592083) | Chicago, IL, United States; Houston, Texas, United States; New York, NY, United States (+1 more) | sponsors | no | 7 | 2024-04-03 |
+| Charles River Associates | [Associate Principal/Cybersecurity & Incident Response (Forensic Services practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/492005) | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States (+2 more) | sponsors | no | 7 | 2026-05-22 |
 | Charles River Associates | [Associate Principal/Wholesale Power Markets Consultant (Energy practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/6911425) | Boston, MA, United States; New York, NY, United States; Salt Lake City, UT, United States (+1 more) | sponsors | no | 7 | 2025-05-22 |
 | Charles River Associates | [Senior Associate (Intellectual Property practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/251474) | Chicago, IL, United States; Houston, Texas, United States; New York, NY, United States (+1 more) | sponsors | no | 6 | 2025-08-06 |
 | Charles River Associates | [Senior Associate/Cybersecurity & Incident Response (Forensic Services practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/1056520) | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States (+2 more) | sponsors | no | 5 | 2024-06-14 |
@@ -159,7 +159,7 @@ Last updated 2026-12-22 12:48 UTC. Open jobs: 329 (policy research 128, energy p
 | RAND Corporation | [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) | citizen_or_clearance | no | 15 | 2026-11-12 |
 | RAND Corporation | [RAND Summer Associate Program - POLICY Research](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/RAND-Summer-Associate-Program---POLICY-Research_R3660) | Santa Monica, CA (Greater Los Angeles Area); Pittsburgh, PA; Boston, MA (+2 more) | citizen_or_clearance | no |  | 2026-10-16 |
 
-### Energy policy (120)
+### Energy policy (121)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -219,6 +219,7 @@ Last updated 2026-12-22 12:48 UTC. Open jobs: 329 (policy research 128, energy p
 | SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000157837276) | Fort Lauderdale, FL, United States | not_mentioned | no |  | 2026-10-26 |
 | SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000157835416) | Boston, MA, United States | not_mentioned | no |  | 2026-10-26 |
 | SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000157836760) | New York, NY, United States | not_mentioned | no |  | 2026-10-26 |
+| Southern Company | [Renewable Contract Analyst](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23341) | Birmingham, AL, United States | not_mentioned | no |  | 2026-12-21 |
 | The Brattle Group | [Energy Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) | Boston, Massachusetts, United States | not_mentioned | no |  | 2026-09-18 |
 | Veolia | [Energy Market Analyst](https://jobs.smartrecruiters.com/Veolia/744000167166354) | Boston, MA, United States | not_mentioned | no |  | 2026-12-15 |
 | Veolia | [Utility Rates & Regulatory Business (Multiple Levels)](https://jobs.smartrecruiters.com/Veolia/744000167170104) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-15 |
@@ -311,7 +312,7 @@ Last updated 2026-12-22 12:48 UTC. Open jobs: 329 (policy research 128, energy p
 | wri/wd501/WRI | [Speechwriter and Executive Communications Manager](https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Speechwriter-and-Executive-Communications-Manager_2026-JR100629) | Washington, D.C., United States | no_sponsorship | yes | 3 | 2026-12-10 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Communications Specialist (multiple opportunities)](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Washington-DC/Communication-Officer--multiple-opportunities-_JR27750) | Washington DC | citizen_or_clearance | yes | 1 | 2026-11-17 |
 
-### Data and tech roles at policy institutions (59)
+### Data and tech roles at policy institutions (60)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -327,6 +328,7 @@ Last updated 2026-12-22 12:48 UTC. Open jobs: 329 (policy research 128, energy p
 | mathematica/4 | [Data Scientist](https://mathematica.csod.com/ux/ats/careersite/4/job/390?c=mathematica) | Princeton, NJ, US; Washington, DC, US; US | not_mentioned | yes |  | 12/16/2026 |
 | mathematica/4 | [Digital Quality Measure Developer (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/381?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 10/12/2026 |
 | mathematica/4 | [Full Stack Software Engineer (Front-End Focus)](https://mathematica.csod.com/ux/ats/careersite/4/job/423?c=mathematica) | US | not_mentioned | yes | 2 | 12/15/2026 |
+| mathematica/4 | [Human Services Research Analyst (Quantitative Research)](https://mathematica.csod.com/ux/ats/careersite/4/job/404?c=mathematica) | Cambridge, MA, US; Princeton, NJ, US; Washington, DC, US (+2 more) | not_mentioned | yes |  | 12/22/2026 |
 | mathematica/4 | [Human Services Researcher, Data Strategy and Analytics (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/406?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Washington, DC, US (+2 more) | not_mentioned | yes |  | 11/20/2026 |
 | mathematica/4 | [Quantitative Researcher, Human Services (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/394?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 11/5/2026 |
 | mathematica/4 | [Senior Cloud Infrastructure Engineer](https://mathematica.csod.com/ux/ats/careersite/4/job/424?c=mathematica) | Princeton, NJ, US; Washington, DC, US; US | not_mentioned | yes |  | 12/14/2026 |
