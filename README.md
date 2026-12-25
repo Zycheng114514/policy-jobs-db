@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 61).
+Last updated 2026-12-25 15:22 UTC. Open jobs: 338 (policy research 137, energy policy 119, communications at policy institutions 22, data and tech roles at policy institutions 60).
 
 ## Files
 
@@ -26,7 +26,7 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 
 ## Open jobs
 
-### Policy research (136)
+### Policy research (137)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | avalerehealth | [Associate Principal, Policy (Medicare Part B) Remote working location](https://jobs.lever.co/avalerehealth/3e1ba274-3939-4d6d-b24a-027f4f49ee05) | Remote (US); Washington DC | not_mentioned | no | 7 | 2026-02-24 |
 | avalerehealth | [Associate Principal, Policy (Vaccines)- Remote US Work role](https://jobs.lever.co/avalerehealth/412e86d3-8aa9-47c0-8ad9-a5b615990336) | Remote (US); Washington DC | not_mentioned | no | 6 | 2026-09-18 |
 | BRG | [Associate Director - Retail Performance Improvement](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Boston-MA/Associate-Director---Retail-Performance-Improvement_JR100088) | Boston, MA; New York, NY; Chicago, IL (+1 more) | not_mentioned | no | 9 | 2026-08-28 |
-| BRG | [Associate Director – Financial Institutions Advisory/ Anti-Financial Crimes](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Associate-Director---Financial-Institutions-Advisory--Anti-Financial-Crimes_JR101319) | New York, NY | not_mentioned | no |  | 2026-12-18 |
+| BRG | [Associate Director – Financial Institutions Advisory/ Anti-Financial Crimes](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Associate-Director---Financial-Institutions-Advisory--Anti-Financial-Crimes_JR101319) | New York, NY | not_mentioned | no | 10 | 2026-12-18 |
 | Center for Strategic and International Studies, Inc. | [Deputy Director and Fellow, China Power Project](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4518764009) | Washington, D.C.; Senior Staff (Fellow and above) | not_mentioned | no | 5 | 2026-12-01 |
 | Center for Strategic and International Studies, Inc. | [Fellow, Critical Minerals Security Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4519072009) | Washington, D.C.; Senior Staff (Fellow and above) | not_mentioned | no | 7 | 2026-12-08 |
 | Center for Strategic and International Studies, Inc. | [Intern--Global Health Policy Center (Fall 2026)](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4406652009) | Washington, D.C.; Interns | not_mentioned | no |  | 2026-09-17 |
@@ -108,6 +108,7 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | georgetown/wd1/Georgetown_Admin_Careers | [Human Resources Policy & Procedures Specialist](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/2115-Wisconsin-Avenue/Human-Resources-Policy---Procedures-Specialist_JR27579-1) | 2115 Wisconsin Avenue | not_mentioned | no | 5 | 2026-09-24 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Policy Director, Economic Dignity Lab - McCourt School of Public Policy - Georgetown University](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/125-E-St-NW-1st-Floor/Policy-Director--Economic-Dignity-Lab---McCourt-School-of-Public-Policy---Georgetown-University_JR27896) | 125 E St NW 1st Floor | not_mentioned | no | 5 | 2026-10-21 |
 | Public Knowledge | [Summer 2027 Sherwin Lee Siy Tech Policy Internship](https://publicknowledge.applytojob.com/apply/jobs/details/vp29jb6Vay) | Washington, DC | not_mentioned | no |  | 2026-12-19 |
+| RAND Corporation | [Research Lead - AI Policy, RAND Center on AI, Security, and Technology (CAST)](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Research-Lead---AI-Policy--RAND-Center-on-AI--Security--and-Technology--CAST-_R3721) |  | not_mentioned | no |  |  |
 | The Brattle Group | [Associate, PhD - Economics Focus (2027)](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744190005) | San Francisco, California, United States; Boston, Massachusetts, United States; Chicago, Illinois, United States (+2 more) | not_mentioned | no |  | 2026-10-15 |
 | The Brattle Group | [Associate, PhD - Economics Focus (2027)](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744189005) | Washington, District of Columbia, United States; Boston, Massachusetts, United States; Chicago, Illinois, United States (+2 more) | not_mentioned | no |  | 2026-10-15 |
 | The Brattle Group | [Associate, PhD - Economics Focus (2027)](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744188005) | New York, New York, United States; Boston, Massachusetts, United States; Chicago, Illinois, United States (+2 more) | not_mentioned | no |  | 2026-10-15 |
@@ -125,7 +126,6 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | The Brattle Group | [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) | Washington, District of Columbia, United States; New York, New York, United States | not_mentioned | no |  | 2026-09-18 |
 | RAND Corporation | [Aeronautical Engineer - Aircraft Systems, Simulation, and Policy Analysis](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/Aeronautical-Engineer---Aircraft-Systems--Simulation--and-Policy-Analysis_R3724) |  | not checked | no |  |  |
 | RAND Corporation | [Astronautical Engineer - Space Systems, Simulation, and Policy Analysis](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/Astronautical-Engineer---Space-Systems--Simulation--and-Policy-Analysis_R3723) | Santa Monica, CA (Greater Los Angeles Area) | not checked | no |  |  |
-| RAND Corporation | [Research Lead - AI Policy, RAND Center on AI, Security, and Technology (CAST)](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Research-Lead---AI-Policy--RAND-Center-on-AI--Security--and-Technology--CAST-_R3721) |  | not checked | no |  |  |
 | BRG | [Analyst, Product Success](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Analyst--Product-Success_JR101217-1) | Remote - USA | no_sponsorship | yes | 1 | 2026-10-26 |
 | BRG | [Associate - Corporate Finance - Healthcare Transaction Advisory (Experienced Hire)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Nashville-TN/Associate---Corporate-Finance---Healthcare-Transaction-Advisory--Experienced-Hire-_JR100104) | Nashville, TN; New York, NY | no_sponsorship | yes | 1 | 2026-08-28 |
 | BRG | [Associate - Corporate Finance - Transaction Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Houston-TX/Associate---Corporate-Finance---Transaction-Advisory_JR100851) | Houston, TX; Dallas, TX | no_sponsorship | yes | 1 | 2026-12-15 |
@@ -143,6 +143,7 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | BRG | [Senior Associate - Valuations](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Boston-MA/Senior-Associate---Valuations_JR100102) | Boston, MA | no_sponsorship | yes |  | 2025-06-16 |
 | BRG | [Senior Associate – Strategic Performance Solutions (Private Equity)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Senior-Associate---Strategic-Performance-Solutions--Private-Equity-_JR100087) | New York, NY | no_sponsorship | yes | 2 | 2026-12-21 |
 | BRG | [Senior Associate-Consultant - Corporate Finance - Healthcare Transaction Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Nashville-TN/Senior-Associate-Consultant---Corporate-Finance---Healthcare-Transaction-Advisory_JR100213) | Nashville, TN; New York, NY; Boston, MA | no_sponsorship | yes | 3 | 2026-08-28 |
+| BRG | [Senior Associate/Consultant Blockchain - Financial Institutions Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Blockchain-Consultant---Financial-Institutions-Advisory_JR100918) | Washington, DC; New York, NY | no_sponsorship | yes | 1 | 2026-12-18 |
 | careers.norc.org/en-us | [Research Associate I – Health Sciences Research - Chicago Loop Hybrid Office](https://careers.norc.org/en-us/job/504000/research-associate-i-health-sciences-research-chicago-loop-hybrid-office) | Chicago - 300 E Randolph St | no_sponsorship | yes |  |  |
 | careers.norc.org/en-us | [Research Associate I – Health Sciences Research - Washington DC Hybrid Office](https://careers.norc.org/en-us/job/504001/research-associate-i-health-sciences-research-washington-dc-hybrid-office) | Washington, DC | no_sponsorship | yes |  |  |
 | careers.norc.org/en-us | [Senior Research Associate – Behavioral Health](https://careers.norc.org/en-us/job/504291/senior-research-associate-behavioral-health) | Washington, DC | no_sponsorship | yes |  |  |
@@ -150,8 +151,9 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | georgetown/wd1/Georgetown_Admin_Careers | [Data Research Analyst, Center for Security and Emerging Technology (CSET), Walsh School of Foreign Service (SFS)](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/500-First-St-NW-7th-Floor/Data-Research-Analyst--Center-for-Security-and-Emerging-Technology--CSET---Walsh-School-of-Foreign-Service--SFS-_JR28276) | 500 First St NW 7th Floor | no_sponsorship | yes | 1 | 2026-11-20 |
 | The Brookings Institution | [Senior Policy Associate](https://careers-brookings.icims.com/jobs/4024/senior-policy-associate-%28job-id%3a-2026-4024%29/job) | Washington, DC, US | no_sponsorship | yes | 6 | 2026-12-11 |
 | American Institutes for Research | [Institute Fellow – Medicare & Medicaid Policy and CMMI Evaluation](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5499781008) | US-Remote; Remote (United States) | no_sponsorship | no | 15 | 2026-12-02 |
+| American Institutes for Research | [Principal Economist, Healthcare Systems, Value, & Policy](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5519427008) | US-Remote; US-VA-Arlington; US-NC-Chapel Hill (+4 more) | no_sponsorship | no | 11 | 2026-12-24 |
 | American Institutes for Research | [Senior Researcher, Medicaid Policy and Financing](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5476943008) | US-Remote; Remote (United States) | no_sponsorship | no | 7 | 2026-11-09 |
-| BRG | [Associate Director - Corporate Finance - Turnaround & Restructuring](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Chicago-IL/Associate-Director---Corporate-Finance---Turnaround---Restructuring_JR101301) | Chicago, IL | no_sponsorship | no |  | 2026-12-10 |
+| BRG | [Associate Director - Corporate Finance - Turnaround & Restructuring](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Chicago-IL/Associate-Director---Corporate-Finance---Turnaround---Restructuring_JR101301) | Chicago, IL | no_sponsorship | no | 9 | 2026-12-10 |
 | BRG | [Associate Director - Financial Institutions Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Associate-Director---Financial-Institutions-Advisory_JR101171) | Washington, DC; New York, NY | no_sponsorship | no | 10 | 2026-10-14 |
 | BRG | [Associate Director / Senior Managing Consultant - Financial Institution Operations & Technology](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Associate-Director---Senior-Managing-Consultant---Financial-Services-Operations---Technology_JR101198) | New York, NY; Boston, MA; Chicago, IL (+1 more) | no_sponsorship | no | 10 | 2026-11-05 |
 | BRG | [Associate Director / Senior Managing Consultant Pod Lead - Financial Institution Operations & Technology](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Associate-Director---Senior-Managing-Consultant-Pod-Lead---Financial-Services-Operations---Technology_JR101195) | New York, NY; Boston, MA; Chicago, IL (+2 more) | no_sponsorship | no | 10 | 2026-10-23 |
@@ -159,7 +161,6 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | BRG | [Associate Director – Finance Excellence – (Strategic Performance Solutions)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Associate-Director---Finance-Excellence----Strategic-Performance-Solutions-_JR101178) | New York, NY; Boston, MA | no_sponsorship | no | 8 | 2026-10-29 |
 | BRG | [Policy Analyst – Healthcare Transactions and Strategy](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Policy-Analyst---Healthcare-Transactions-and-Strategy_JR101220) | Washington, DC; Remote - USA | no_sponsorship | no | 5 | 2026-10-27 |
 | BRG | [Senior Associate – Enterprise Strategy – Healthcare](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Chicago-IL/Senior-Associate---Enterprise-Strategy---Healthcare_JR101235) |  | no_sponsorship | no |  | 2026-11-23 |
-| BRG | [Senior Associate/Consultant Blockchain - Financial Institutions Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Blockchain-Consultant---Financial-Institutions-Advisory_JR100918) |  | no_sponsorship | no |  | 2026-12-18 |
 | Center for Global Development | [Senior Policy Analyst - Market Shaping Accelerator](https://centerforglobaldevelopment.applytojob.com/apply/jobs/details/5uuAOdbLe0) | Washington, DC | no_sponsorship | no | 5 | 2026-12-11 |
 | RTI International | [PhD-level Research Economist - U.S. Health Policy](https://careers.rti.org/jobs/13657?lang=en-us) | Durham, North Carolina; United States | no_sponsorship | no |  | 2026-10-14 |
 | cnas | [Fellow/Senior Fellow](https://cnas.bamboohr.com/careers/144) | Washington, District of Columbia, United States | citizen_or_clearance | yes |  | 2026-11-09 |
@@ -167,7 +168,7 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | RAND Corporation | [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) | citizen_or_clearance | no | 15 | 2026-11-12 |
 | RAND Corporation | [RAND Summer Associate Program - POLICY Research](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/RAND-Summer-Associate-Program---POLICY-Research_R3660) | Santa Monica, CA (Greater Los Angeles Area); Pittsburgh, PA; Boston, MA (+2 more) | citizen_or_clearance | no |  | 2026-10-16 |
 
-### Energy policy (120)
+### Energy policy (119)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -185,7 +186,6 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | City of Austin | [Assistant City Attorney IV or V - Utilities and Regulatory - Austin City Attorney's Office](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Austin-City-Hall/Assistant-City-Attorney-IV-or-V---Utilities-and-Regulatory---Austin-City-Attorney-s-Office_JR105924) | Austin City Hall | not_mentioned | yes |  | 2026-11-18 |
 | City of Austin | [Utility Account Analyst - Austin Water](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Waller-Creek-Center/Utility-Account-Analyst---Austin-Water_JR105952) | Waller Creek Center | not_mentioned | yes | 4 | 2026-11-20 |
 | City of Austin | [Utility Regulatory Policy Analyst - Austin Energy](https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Austin-Energy-Headquarters/Utility-Regulatory-Policy-Analyst---Austin-Energy_JR105699) | Austin Energy Headquarters | not_mentioned | yes | 3 | 2026-11-03 |
-| Daymark Energy Advisors | [Energy Analyst](https://www.daymarkea.com/contact-us/join-our-team/power-market-simulation-forecasting-expert-May2026) |  | not_mentioned | yes |  |  |
 | DNV | [Senior Solar Energy Analyst](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7831) | Houston, TX, United States; Portland, OR, United States; San Diego, CA, United States (+5 more) | not_mentioned | yes |  | 2026-10-16 |
 | DNV | [Senior Wind Energy Analyst](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7759) | Seattle, WA, United States; Medford, MA, United States; Portland, OR, United States (+7 more) | not_mentioned | yes |  | 2026-11-19 |
 | Dow Jones | [Energy Research Analyst](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Houston-TX---OPIS/Energy-Research-Analyst_Job_Req_55231) | Houston, TX - OPIS | not_mentioned | yes | 1 | 2026-10-26 |
@@ -319,7 +319,7 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | wri/wd501/WRI | [Speechwriter and Executive Communications Manager](https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Speechwriter-and-Executive-Communications-Manager_2026-JR100629) | Washington, D.C., United States | no_sponsorship | yes | 3 | 2026-12-10 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Communications Specialist (multiple opportunities)](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Washington-DC/Communication-Officer--multiple-opportunities-_JR27750) | Washington DC | citizen_or_clearance | yes | 1 | 2026-11-17 |
 
-### Data and tech roles at policy institutions (61)
+### Data and tech roles at policy institutions (60)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -349,7 +349,6 @@ Last updated 2026-12-24 12:51 UTC. Open jobs: 339 (policy research 136, energy p
 | Code for America | [Principal Product Manager](https://job-boards.greenhouse.io/codeforamerica/jobs/8404368) | Remote (in the U.S.); Varies | not_mentioned | no | 10 | 2026-11-23 |
 | Code for America | [Principal Software Engineer](https://job-boards.greenhouse.io/codeforamerica/jobs/8174930) | Remote (in the U.S.); Varies | not_mentioned | no | 10 | 2026-09-11 |
 | Code for America | [Staff Software Engineer](https://job-boards.greenhouse.io/codeforamerica/jobs/8165204) | Remote (in the U.S.); Varies | not_mentioned | no | 7 | 2026-08-31 |
-| American Institutes for Research | [Quantitative Researcher, Healthcare Systems, Value, & Policy](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5513221008) | US-Remote; US-VA-Arlington; US-NC-Chapel Hill (+4 more) | no_sponsorship | yes | 4 | 2026-12-16 |
 | American Institutes for Research | [Quantitative Researcher, Secondary and Postsecondary Pathways](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5486758008) | US-Remote; Remote (United States) | no_sponsorship | yes | 4 | 2026-11-20 |
 | BRG | [Analyst, Data Analytics](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Analyst--Data-Analytics_JR101209) | Washington, DC | no_sponsorship | yes | 2 | 2026-10-23 |
 | BRG | [Associate Director AI Product Engineer - Financial Institution Operations & Technology](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Associate-Director-AI-Product-Engineer---Financial-Institution-Operations---Technology_JR101238) | Remote - USA | no_sponsorship | yes | 1 | 2026-11-02 |
