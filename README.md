@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-26 12:50 UTC. Open jobs: 337 (policy research 137, energy policy 119, communications at policy institutions 22, data and tech roles at policy institutions 59).
+Last updated 2026-12-27 15:20 UTC. Open jobs: 334 (policy research 137, energy policy 116, communications at policy institutions 22, data and tech roles at policy institutions 59).
 
 ## Files
 
@@ -168,7 +168,7 @@ Last updated 2026-12-26 12:50 UTC. Open jobs: 337 (policy research 137, energy p
 | RAND Corporation | [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) | citizen_or_clearance | no | 15 | 2026-11-12 |
 | RAND Corporation | [RAND Summer Associate Program - POLICY Research](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/RAND-Summer-Associate-Program---POLICY-Research_R3660) | Santa Monica, CA (Greater Los Angeles Area); Pittsburgh, PA; Boston, MA (+2 more) | citizen_or_clearance | no |  | 2026-10-16 |
 
-### Energy policy (119)
+### Energy policy (116)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -223,9 +223,6 @@ Last updated 2026-12-26 12:50 UTC. Open jobs: 337 (policy research 137, energy p
 | Huntington Bancshares | [Power Market and Technical Diligence Analyst](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Denver-CO/Power-Market-and-Technical-Diligence-Analyst_R0076581-1) | Denver, CO; Chicago, IL; Pittsburgh, PA (+8 more) | not_mentioned | no | 5 | 2026-10-30 |
 | ICF International | [Senior Energy Transmission Regulatory Specialist](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Sacramento-CA/Senior-Energy-Transmission-Regulatory-Specialist_R2603055) | Sacramento, CA; San Francisco, CA | not_mentioned | no | 8 | 2026-10-09 |
 | ProSidian Consulting, LLC | [Mid Level Energy Programs Regulatory Advisor](https://jobs.smartrecruiters.com/prosidianconsulting/743999664070709) | Washington, DC, United States | not_mentioned | no |  | 2017-12-22 |
-| SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000157837276) | Fort Lauderdale, FL, United States | not_mentioned | no |  | 2026-10-26 |
-| SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000157835416) | Boston, MA, United States | not_mentioned | no |  | 2026-10-26 |
-| SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000157836760) | New York, NY, United States | not_mentioned | no |  | 2026-10-26 |
 | Southern Company | [Renewable Contract Analyst](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23341) | Birmingham, AL, United States | not_mentioned | no |  | 2026-12-21 |
 | The Brattle Group | [Energy Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) | Boston, Massachusetts, United States | not_mentioned | no |  | 2026-09-18 |
 | Veolia | [Energy Market Analyst](https://jobs.smartrecruiters.com/Veolia/744000167166354) | Boston, MA, United States | not_mentioned | no |  | 2026-12-15 |
