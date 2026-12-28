@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-27 15:20 UTC. Open jobs: 334 (policy research 137, energy policy 116, communications at policy institutions 22, data and tech roles at policy institutions 59).
+Last updated 2026-12-28 12:50 UTC. Open jobs: 334 (policy research 137, energy policy 116, communications at policy institutions 22, data and tech roles at policy institutions 59).
 
 ## Files
 
