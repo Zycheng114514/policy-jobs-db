@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-29 15:19 UTC. Open jobs: 335 (policy research 137, energy policy 117, communications at policy institutions 22, data and tech roles at policy institutions 59).
+Last updated 2026-12-30 12:51 UTC. Open jobs: 338 (policy research 138, energy policy 118, communications at policy institutions 22, data and tech roles at policy institutions 60).
 
 ## Files
 
@@ -26,7 +26,7 @@ Last updated 2026-12-29 15:19 UTC. Open jobs: 335 (policy research 137, energy p
 
 ## Open jobs
 
-### Policy research (137)
+### Policy research (138)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -124,6 +124,7 @@ Last updated 2026-12-29 15:19 UTC. Open jobs: 335 (policy research 137, energy p
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) | New York, New York, United States; Washington, District of Columbia, United States | not_mentioned | no |  | 2026-09-18 |
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) | Washington, District of Columbia, United States; Chicago, Illinois, United States | not_mentioned | no |  | 2026-09-18 |
 | The Brattle Group | [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) | Washington, District of Columbia, United States; New York, New York, United States | not_mentioned | no |  | 2026-09-18 |
+| urban/wd115/Urban-Careers | [Research Assistant – Quantitative (Health, Income, and Benefits Policy Division)](https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801664-1) | The Urban Institute (DC) | not checked | no |  | 2026-12-30 |
 | BRG | [Analyst, Product Success](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Analyst--Product-Success_JR101217-1) | Remote - USA | no_sponsorship | yes | 1 | 2026-10-26 |
 | BRG | [Associate - Corporate Finance - Healthcare Transaction Advisory (Experienced Hire)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Nashville-TN/Associate---Corporate-Finance---Healthcare-Transaction-Advisory--Experienced-Hire-_JR100104) | Nashville, TN; New York, NY | no_sponsorship | yes | 1 | 2026-08-28 |
 | BRG | [Associate - Corporate Finance - Transaction Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Houston-TX/Associate---Corporate-Finance---Transaction-Advisory_JR100851) | Houston, TX; Dallas, TX | no_sponsorship | yes | 1 | 2026-12-15 |
@@ -168,7 +169,7 @@ Last updated 2026-12-29 15:19 UTC. Open jobs: 335 (policy research 137, energy p
 | RAND Corporation | [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) | citizen_or_clearance | no | 15 | 2026-11-12 |
 | RAND Corporation | [RAND Summer Associate Program - POLICY Research](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/RAND-Summer-Associate-Program---POLICY-Research_R3660) | Santa Monica, CA (Greater Los Angeles Area); Pittsburgh, PA; Boston, MA (+2 more) | citizen_or_clearance | no |  | 2026-10-16 |
 
-### Energy policy (117)
+### Energy policy (118)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -227,6 +228,7 @@ Last updated 2026-12-29 15:19 UTC. Open jobs: 335 (policy research 137, energy p
 | Southern Company | [Renewable Contract Analyst](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23341) | Birmingham, AL, United States | not_mentioned | no |  | 2026-12-21 |
 | The Brattle Group | [Energy Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) | Boston, Massachusetts, United States | not_mentioned | no |  | 2026-09-18 |
 | Veolia | [Energy Market Analyst](https://jobs.smartrecruiters.com/Veolia/744000167166354) | Boston, MA, United States | not_mentioned | no |  | 2026-12-15 |
+| Veolia | [Utility Rates & Regulatory Business (Manager / Specialist / Analyst)](https://jobs.smartrecruiters.com/Veolia/744000169142799) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-28 |
 | Veolia | [Utility Rates & Regulatory Business (Multiple Levels)](https://jobs.smartrecruiters.com/Veolia/744000167170104) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-15 |
 | Veolia Environnement SA | [Energy Market Analyst](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000148315049) | Boston, MA, United States | not_mentioned | no |  | 2026-09-08 |
 | Veolia Environnement SA | [Utility Rates & Regulatory Business (Multiple Levels)](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164876969) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-02 |
@@ -317,7 +319,7 @@ Last updated 2026-12-29 15:19 UTC. Open jobs: 335 (policy research 137, energy p
 | wri/wd501/WRI | [Speechwriter and Executive Communications Manager](https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Speechwriter-and-Executive-Communications-Manager_2026-JR100629) | Washington, D.C., United States | no_sponsorship | yes | 3 | 2026-12-10 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Communications Specialist (multiple opportunities)](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Washington-DC/Communication-Officer--multiple-opportunities-_JR27750) | Washington DC | citizen_or_clearance | yes | 1 | 2026-11-17 |
 
-### Data and tech roles at policy institutions (59)
+### Data and tech roles at policy institutions (60)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -358,6 +360,7 @@ Last updated 2026-12-29 15:19 UTC. Open jobs: 335 (policy research 137, energy p
 | The Brattle Group | [Data and AI Engineer - July 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4751955005) | San Francisco, California, United States; Boston, Massachusetts, United States | no_sponsorship | yes | 0 | 2026-11-06 |
 | The Brattle Group | [Data and AI Engineer - July 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4713471005) | Boston, Massachusetts, United States | no_sponsorship | yes | 0 | 2026-07-15 |
 | American Institutes for Research | [Institute Fellow – Medicaid Policy, Financing & Analytics](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5499736008) | US-Remote; Remote (United States) | no_sponsorship | no | 15 | 2026-12-02 |
+| American Institutes for Research | [Principal Researcher, AI in Education](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5519399008) | US-Remote; US-VA-Arlington; US-NC-Chapel Hill (+4 more) | no_sponsorship | no | 11 | 2026-12-29 |
 | American Institutes for Research | [Senior Quantitative Researcher – CMMI Evaluations](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5448353008) | US-Remote; US-VA-Arlington; US-NC-Chapel Hill (+4 more) | no_sponsorship | no | 7 | 2026-10-08 |
 | BRG | [Lead Cloud & Agentic AI Infrastructure Engineer](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Lead-Cloud---Agentic-AI-Infrastructure-Engineer_JR101291) | Remote - USA | no_sponsorship | no | 7 | 2026-12-10 |
 | BRG | [Manager, Strategic Analytics](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Manager--Strategic-Analytics_JR101043) | Remote - USA | no_sponsorship | no | 7 | 2026-08-27 |
