@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2026-12-31 15:21 UTC. Open jobs: 338 (policy research 138, energy policy 118, communications at policy institutions 22, data and tech roles at policy institutions 60).
+Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy policy 117, communications at policy institutions 22, data and tech roles at policy institutions 60).
 
 ## Files
 
@@ -146,7 +146,7 @@ Last updated 2026-12-31 15:21 UTC. Open jobs: 338 (policy research 138, energy p
 | careers.norc.org/en-us | [Research Associate I – Health Sciences Research - Washington DC Hybrid Office](https://careers.norc.org/en-us/job/504001/research-associate-i-health-sciences-research-washington-dc-hybrid-office) | Washington, DC | no_sponsorship | yes |  |  |
 | careers.norc.org/en-us | [Senior Research Associate – Behavioral Health](https://careers.norc.org/en-us/job/504291/senior-research-associate-behavioral-health) | Washington, DC | no_sponsorship | yes |  |  |
 | Center for Global Development | [Research Assistant to the Vice President](https://centerforglobaldevelopment.applytojob.com/apply/jobs/details/9TeUbbETOS) | Washington, DC | no_sponsorship | yes |  | 2026-12-07 |
-| Econ One Research, Inc. | [Analyst](https://apply.workable.com/j/A1BEA22C5F) | San Diego, California, United States | no_sponsorship | yes |  | 2026-12-30 |
+| Econ One Research, Inc. | [Analyst](https://apply.workable.com/j/A1BEA22C5F) | Los Angeles, California, United States | no_sponsorship | yes |  | 2026-12-30 |
 | georgetown/wd1/Georgetown_Admin_Careers | [Data Research Analyst, Center for Security and Emerging Technology (CSET), Walsh School of Foreign Service (SFS)](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/500-First-St-NW-7th-Floor/Data-Research-Analyst--Center-for-Security-and-Emerging-Technology--CSET---Walsh-School-of-Foreign-Service--SFS-_JR28276) | 500 First St NW 7th Floor | no_sponsorship | yes | 1 | 2026-11-20 |
 | The Brookings Institution | [Senior Policy Associate](https://careers-brookings.icims.com/jobs/4024/senior-policy-associate-%28job-id%3a-2026-4024%29/job) | Washington, DC, US | no_sponsorship | yes | 6 | 2026-12-11 |
 | American Institutes for Research | [Institute Fellow – Medicare & Medicaid Policy and CMMI Evaluation](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5499781008) | US-Remote; Remote (United States) | no_sponsorship | no | 15 | 2026-12-02 |
@@ -169,7 +169,7 @@ Last updated 2026-12-31 15:21 UTC. Open jobs: 338 (policy research 138, energy p
 | RAND Corporation | [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) | citizen_or_clearance | no | 15 | 2026-11-12 |
 | RAND Corporation | [RAND Summer Associate Program - POLICY Research](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/RAND-Summer-Associate-Program---POLICY-Research_R3660) | Santa Monica, CA (Greater Los Angeles Area); Pittsburgh, PA; Boston, MA (+2 more) | citizen_or_clearance | no |  | 2026-10-16 |
 
-### Energy policy (118)
+### Energy policy (117)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -210,7 +210,6 @@ Last updated 2026-12-31 15:21 UTC. Open jobs: 338 (policy research 138, energy p
 | Wood Mackenzie | [Research Analyst - Power Market](https://woodmac.wd3.myworkdayjobs.com/woodmaccareers/job/Gurugram-IN/Research-Analyst---Power-Market_JR3402) | Gurugram, IN | not_mentioned | yes | 3 | 2026-10-05 |
 | AltaGas | [WGL Energy - Senior Retail Energy Analyst](https://wgl.wd5.myworkdayjobs.com/altagas/job/Vienna-VA/WGL-Energy---Senior-Retail-Energy-Analyst_R7166) | Vienna, VA | not_mentioned | no | 5 | 2026-11-23 |
 | American Electric Power | [Commercial Energy Supply Analyst Sr. / Commercial Operations](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Commercial-Energy-Supply-Analyst-Sr---Commercial-Operations_R20729) | Columbus, OH | not_mentioned | no | 7 | 2026-11-05 |
-| Antora Energy | [Director of Grid Policy](https://job-boards.greenhouse.io/antora/jobs/6128211004) | Remote, USA; Remote - US | not_mentioned | no | 8 | 2026-07-29 |
 | Brookhaven Lab | [Research Associate - Electrochemical Energy Storage](https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Research-Associate---Electrochemical-Energy-Storage_JR102313) | Upton, NY | not_mentioned | no | 5 | 2026-09-29 |
 | Central Hudson | [Energy Policy & Regulation Intern](https://cenhud.wd5.myworkdayjobs.com/cenhud/job/Poughkeepsie/Energy-Policy---Regulation-Intern_R2143) | Poughkeepsie | not_mentioned | no |  | 2026-09-11 |
 | Citi | [Operational Risk Manager - Platform Utilities and Infrastructure Analyst-VP](https://citi.wd5.myworkdayjobs.com/2/job/Getzville-New-York-United-States/Operational-Risk-Manager---Platform-Utilities-and-Infrastructure-Analyst-VP_26994689) | Getzville New York United States | not_mentioned | no | 6 | 2026-10-16 |
@@ -227,15 +226,14 @@ Last updated 2026-12-31 15:21 UTC. Open jobs: 338 (policy research 138, energy p
 | ProSidian Consulting, LLC | [Mid Level Energy Programs Regulatory Advisor](https://jobs.smartrecruiters.com/prosidianconsulting/743999664070709) | Washington, DC, United States | not_mentioned | no |  | 2017-12-22 |
 | Southern Company | [Renewable Contract Analyst](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23341) | Birmingham, AL, United States | not_mentioned | no |  | 2026-12-21 |
 | The Brattle Group | [Energy Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) | Boston, Massachusetts, United States | not_mentioned | no |  | 2026-09-18 |
-| Veolia | [Energy Market Analyst](https://jobs.smartrecruiters.com/Veolia/744000167166354) | Boston, MA, United States | not_mentioned | no |  | 2026-12-15 |
 | Veolia | [Utility Rates & Regulatory Business (Manager / Specialist / Analyst)](https://jobs.smartrecruiters.com/Veolia/744000169142799) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-28 |
-| Veolia | [Utility Rates & Regulatory Business (Multiple Levels)](https://jobs.smartrecruiters.com/Veolia/744000167170104) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-15 |
 | Veolia Environnement SA | [Energy Market Analyst](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000148315049) | Boston, MA, United States | not_mentioned | no |  | 2026-09-08 |
 | Veolia Environnement SA | [Utility Rates & Regulatory Business (Multiple Levels)](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164876969) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-02 |
 | Wood Mackenzie | [Senior Research Analyst - Power Market](https://woodmac.wd3.myworkdayjobs.com/woodmaccareers/job/Gurugram-IN/Senior-Research-Analyst---Power-Market_JR2909) | Gurugram, IN | not_mentioned | no | 5 | 2026-10-12 |
 | WSP | [Senior Energy Regulatory Advisor](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97265) | United States; New York, NY, United States; Chicago, IL, United States (+3 more) | not_mentioned | no |  | 2026-10-16 |
 | Air Products | [European Energy Analyst](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Brussels-Belgium/European-Energy-Analyst_JR-2026-21847-1) |  | not checked | no |  | 2026-10-25 |
 | Cushman & Wakefield | [Energy Analyst](https://cw.wd1.myworkdayjobs.com/external/job/Chicago-Illinois-USA/Energy-Analyst_R336520) |  | not checked | no |  | 2026-10-01 |
+| Ascend Analytics | [Senior Energy Analyst](https://ascendanalytics.bamboohr.com/careers/47) | Calgary, Alberta, Canada; Remote | no_sponsorship | yes | 2 | 2026-12-11 |
 | Dewberry | [Subsurface Utility Engineering (SUE) Utility Analyst](https://careers-dewberry.icims.com/jobs/16563/subsurface-utility-engineering-%28sue%29-utility-analyst/job) | Raleigh, NC, US | no_sponsorship | yes |  | 2026-10-30 |
 | Dewberry | [Subsurface Utility Engineering (SUE) Utility Analyst](https://careers-dewberry.icims.com/jobs/16465/subsurface-utility-engineering-%28sue%29-utility-analyst/job) | Gainesville, VA, US | no_sponsorship | yes |  | 2026-10-13 |
 | Dewberry | [Subsurface Utility Engineering (SUE) Utility Analyst](https://careers-dewberry.icims.com/jobs/16300/subsurface-utility-engineering-%28sue%29-utility-analyst/job) | Charlotte, NC, US | no_sponsorship | yes |  | 2026-09-02 |
@@ -244,6 +242,7 @@ Last updated 2026-12-31 15:21 UTC. Open jobs: 338 (policy research 138, energy p
 | Idaho Power | [GIS Utility Model Analyst or Senior](https://idahopowercompany.wd1.myworkdayjobs.com/external/job/Boise-ID/GIS-Utility-Model-Analyst-or-Senior_R0005018) | Boise, ID | no_sponsorship | yes | 1 | 2026-11-05 |
 | Voltus | [Energy Markets Analyst](https://jobs.lever.co/voltus/2e47d374-cce3-460f-b107-bb42e0e82f4e) | Remote | no_sponsorship | yes |  | 2026-11-30 |
 | Voltus | [Senior Energy Markets Analyst, PJM](https://jobs.lever.co/voltus/9714394d-00dc-43a0-b9c1-c79f95375c4f) | Remote | no_sponsorship | yes | 3 | 2026-11-17 |
+| Ascend Analytics | [Principal Energy Analyst](https://ascendanalytics.bamboohr.com/careers/45) | Calgary, Alberta, Canada; Remote | no_sponsorship | no | 5 | 2026-12-03 |
 | Bloom Energy | [Utilities Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Utilities-Analyst-Intern_JR-25348) | San Jose, California | no_sponsorship | no |  | 2026-11-11 |
 | GE Vernova | [GE Vernova - Energy Technology Analyst Intern - Summer 2027](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/GE-Vernova---Energy-Technology-Analyst-Intern---Summer-2027_R5054316-2) | Schenectady | no_sponsorship | no |  | 2026-10-09 |
 | GE Vernova | [Lead Energy Technology Analyst](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Lead-Energy-Technology-Analyst_R5056535-2) | Schenectady; Cambridge; Greenville (+1 more) | no_sponsorship | no | 5 | 2026-10-21 |
