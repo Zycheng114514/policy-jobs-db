@@ -2,7 +2,7 @@
 
 Open US jobs in policy research, energy policy and communications at policy institutions, plus data and tech roles at those institutions. Read every day from the employers' own career sites and labelled for visa sponsorship and entry level.
 
-Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy policy 117, communications at policy institutions 22, data and tech roles at policy institutions 60).
+Last updated 2027-01-02 15:18 UTC. Open jobs: 341 (policy research 139, energy policy 120, communications at policy institutions 22, data and tech roles at policy institutions 60).
 
 ## Files
 
@@ -26,7 +26,7 @@ Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy p
 
 ## Open jobs
 
-### Policy research (138)
+### Policy research (139)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -78,7 +78,6 @@ Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy p
 | mathematica/4 | [Research Associate, Education & Employment](https://mathematica.csod.com/ux/ats/careersite/4/job/428?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 12/21/2026 |
 | mathematica/4 | [Senior Fellow - Medicaid (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/373?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 9/21/2026 |
 | mathematica/4 | [Senior/Principal Researcher, Medicaid Policy and Program (Remote Eligible)](https://mathematica.csod.com/ux/ats/careersite/4/job/332?c=mathematica) | Cambridge, MA, US; Chicago, IL, US; Princeton, NJ, US (+2 more) | not_mentioned | yes |  | 5/20/2026 |
-| Pew Research Center | [Research Associate, U.S. Demography, Race & Ethnicity](https://pewtrusts.wd5.myworkdayjobs.com/CenterExternal/job/Washington-DC-Pew-Research-Center/Research-Associate--US-Demography--Race---Ethnicity_R003304) | Washington, DC (Pew Research Center) | not_mentioned | yes | 3 | 2026-10-07 |
 | RAND Corporation | [Research Lead - AI Policy, RAND Center on AI, Security, and Technology (CAST)](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Research-Lead---AI-Policy--RAND-Center-on-AI--Security--and-Technology--CAST-_R3721) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) (+2 more) | not_mentioned | yes |  | 2026-12-22 |
 | RTI International | [Research Assistant (Contractor) – Neuropsychopharmacology](https://careers.rti.org/jobs/13585?lang=en-us) | Durham, North Carolina | not_mentioned | yes |  | 2026-09-11 |
 | The Brattle Group | [Associate, MBA - Corporate Finance](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4738128005) | New York, New York, United States | not_mentioned | yes |  | 2026-09-25 |
@@ -125,6 +124,7 @@ Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy p
 | The Brattle Group | [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) | Washington, District of Columbia, United States; Chicago, Illinois, United States | not_mentioned | no |  | 2026-09-18 |
 | The Brattle Group | [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) | Washington, District of Columbia, United States; New York, New York, United States | not_mentioned | no |  | 2026-09-18 |
 | BRG | [Analyst, Product Success](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Analyst--Product-Success_JR101217-1) | Remote - USA | no_sponsorship | yes | 1 | 2026-10-26 |
+| BRG | [Associate](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Tampa-FL/Associate_JR101336) | Tampa, FL | no_sponsorship | yes | 0 | 2026-12-31 |
 | BRG | [Associate - Corporate Finance - Healthcare Transaction Advisory (Experienced Hire)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Nashville-TN/Associate---Corporate-Finance---Healthcare-Transaction-Advisory--Experienced-Hire-_JR100104) | Nashville, TN; New York, NY | no_sponsorship | yes | 1 | 2026-08-28 |
 | BRG | [Associate - Corporate Finance - Transaction Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Houston-TX/Associate---Corporate-Finance---Transaction-Advisory_JR100851) | Houston, TX; Dallas, TX | no_sponsorship | yes | 1 | 2026-12-15 |
 | BRG | [Associate, Product Support](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Associate--Product-Support_JR101036) | Remote - USA | no_sponsorship | yes | 2 | 2026-08-21 |
@@ -139,6 +139,7 @@ Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy p
 | BRG | [Senior Associate - Revenue Cycle - Healthcare](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Chicago-IL/Senior-Associate---Revenue-Cycle---Healthcare_JR101138) | Chicago, IL; New York, NY; Washington, DC (+1 more) | no_sponsorship | yes | 2 | 2026-09-29 |
 | BRG | [Senior Associate - Valuation](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Senior-Associate---Valuation_JR100697) | New York, NY; Boston, MA | no_sponsorship | yes |  | 2026-08-28 |
 | BRG | [Senior Associate - Valuations](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Boston-MA/Senior-Associate---Valuations_JR100102) | Boston, MA | no_sponsorship | yes |  | 2025-06-16 |
+| BRG | [Senior Associate / Associate - Corporate Finance - Turnaround & Restructuring](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Boston-MA/Senior-Associate---Associate---Corporate-Finance---Turnaround---Restructuring_JR101334) | Boston, MA; Chicago, IL; Los Angeles, CA | no_sponsorship | yes | 3 | 2026-12-29 |
 | BRG | [Senior Associate – Strategic Performance Solutions (Private Equity)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/New-York-NY/Senior-Associate---Strategic-Performance-Solutions--Private-Equity-_JR100087) | New York, NY | no_sponsorship | yes | 2 | 2026-12-21 |
 | BRG | [Senior Associate-Consultant - Corporate Finance - Healthcare Transaction Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Nashville-TN/Senior-Associate-Consultant---Corporate-Finance---Healthcare-Transaction-Advisory_JR100213) | Nashville, TN; New York, NY; Boston, MA | no_sponsorship | yes | 3 | 2026-08-28 |
 | BRG | [Senior Associate/Consultant Blockchain - Financial Institutions Advisory](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Blockchain-Consultant---Financial-Institutions-Advisory_JR100918) | Washington, DC; New York, NY | no_sponsorship | yes | 1 | 2026-12-18 |
@@ -169,7 +170,7 @@ Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy p
 | RAND Corporation | [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) | Washington, DC (DC Metro Area); Pittsburgh, PA; Santa Monica, CA (Greater Los Angeles Area) | citizen_or_clearance | no | 15 | 2026-11-12 |
 | RAND Corporation | [RAND Summer Associate Program - POLICY Research](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/RAND-Summer-Associate-Program---POLICY-Research_R3660) | Santa Monica, CA (Greater Los Angeles Area); Pittsburgh, PA; Boston, MA (+2 more) | citizen_or_clearance | no |  | 2026-10-16 |
 
-### Energy policy (117)
+### Energy policy (120)
 
 | Company | Title | Location | Sponsorship | Applicable | Years | Posted |
 |---|---|---|---|---|---|---|
@@ -219,11 +220,15 @@ Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy p
 | Dairyland Power Cooperative | [Senior Energy Credit Risk Analyst (Hybrid, La Crosse, WI)](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Senior-Credit-Analyst--Hybrid--La-Crosse--WI-_JR101110) | La Crosse, Wisconsin | not_mentioned | no | 8 | 2026-11-23 |
 | ENFRA LLC | [Energy Systems Analyst III](https://careers-enfra.icims.com/jobs/11811/energy-systems-analyst-iii/job) | Coppell, TX, US | not_mentioned | no | 5 | 2026-11-17 |
 | ENFRA LLC | [Energy Systems Analyst III](https://careers-enfra.icims.com/jobs/11730/energy-systems-analyst-iii/job) | Charlotte, NC, US | not_mentioned | no | 5 | 2026-11-05 |
+| Equinor | [Commercial Operations/Energy Market Analyst](https://equinor.wd3.myworkdayjobs.com/EQNR/job/Warszawa-Poland/Commercial-Operations-Energy-Market-Analyst_JR108305) |  | not_mentioned | no |  | 2026-12-18 |
 | ERM | [Consulting Director, Power, Energy & Regulatory Advisory](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Walnut-Creek-California/Consulting-Director--Power--Energy---Regulatory-Advisory_R00031559-1) | Walnut Creek, California; Irvine, California; Carpinteria, California (+3 more) | not_mentioned | no | 8 | 2026-10-01 |
 | Huntington Bancshares | [Power Market and Technical Diligence Analyst](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Denver-CO/Power-Market-and-Technical-Diligence-Analyst_R0076581-1) | Denver, CO; Chicago, IL; Pittsburgh, PA (+8 more) | not_mentioned | no | 5 | 2026-10-30 |
 | ICF International | [Senior Energy Transmission Regulatory Specialist](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Sacramento-CA/Senior-Energy-Transmission-Regulatory-Specialist_R2603055) | Sacramento, CA; San Francisco, CA | not_mentioned | no | 8 | 2026-10-09 |
 | Kentucky Personnel Cabinet | [Team Kentucky Internship Program - Energy & Environment - Office of Energy Policy](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/job/82682?c=kypersonnelcabinet) | Frankfort, KY, US | not_mentioned | no |  | 11/16/2026 |
 | ProSidian Consulting, LLC | [Mid Level Energy Programs Regulatory Advisor](https://jobs.smartrecruiters.com/prosidianconsulting/743999664070709) | Washington, DC, United States | not_mentioned | no |  | 2017-12-22 |
+| SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000169632899) | Fort Lauderdale, FL, United States | not_mentioned | no |  | 2027-01-01 |
+| SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000169632849) | Boston, MA, United States | not_mentioned | no |  | 2027-01-01 |
+| SOCOTEC | [Energy Analyst](https://jobs.smartrecruiters.com/Socotec/744000169632279) | New York, NY, United States | not_mentioned | no |  | 2027-01-01 |
 | Southern Company | [Renewable Contract Analyst](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23341) | Birmingham, AL, United States | not_mentioned | no |  | 2026-12-21 |
 | The Brattle Group | [Energy Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) | Boston, Massachusetts, United States | not_mentioned | no |  | 2026-09-18 |
 | Veolia | [Utility Rates & Regulatory Business (Manager / Specialist / Analyst)](https://jobs.smartrecruiters.com/Veolia/744000169142799) | Paramus, NJ, United States | not_mentioned | no |  | 2026-12-28 |
@@ -248,7 +253,6 @@ Last updated 2027-01-01 12:51 UTC. Open jobs: 337 (policy research 138, energy p
 | GE Vernova | [Lead Energy Technology Analyst](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Lead-Energy-Technology-Analyst_R5056535-2) | Schenectady; Cambridge; Greenville (+1 more) | no_sponsorship | no | 5 | 2026-10-21 |
 | ISO New England, Inc Student Internships | [Student Internship - Dynamic Dashboard Development & Energy Market Analyst](https://job-boards.greenhouse.io/studentinternships/jobs/4453371009) | Holyoke, Massachusetts, United States | no_sponsorship | no |  | 2026-10-16 |
 | ProSidian Consulting, LLC | [Energy Systems Modeler / Energy Market Economic And Regulatory Analysis [DOEOP098103]](https://jobs.smartrecruiters.com/prosidianconsulting/744000028543315) | Washington, DC, United States | no_sponsorship | no |  | 2024-11-26 |
-| wri/wd501/WRI | [Manager, State Clean Energy Policy](https://wri.wd501.myworkdayjobs.com/WRI/job/Washington-DC-United-States/Manager--Clean-Energy-Community-Programs_2026-JR100594) | Washington, D.C., United States | no_sponsorship | no | 7 | 2026-12-01 |
 | AeroVironment | [Directed Energy Materials Planning Analyst](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Directed-Energy-Materials-Planning-Analyst_9305) | Albuquerque, NM | citizen_or_clearance | yes | 4 | 2026-11-06 |
 | AeroVironment | [Directed Energy Materials Planning Analyst](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Directed-Energy-Materials-Planning-Analyst_9302) | Albuquerque, NM | citizen_or_clearance | yes | 4 | 2026-11-06 |
 | AeroVironment | [Directed Energy Materials Planning Associate Analyst](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Directed-Energy-Materials-Planning-Associate-Analyst_9308) | Albuquerque, NM | citizen_or_clearance | yes | 1 | 2026-11-06 |
